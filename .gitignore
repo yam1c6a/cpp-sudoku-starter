@@ -1,0 +1,67 @@
+# ========================================
+# C++ / CMake / Visual Studio / raylib
+# ========================================
+
+# Build directories
+build/
+cmake-build*/
+out/
+bin/
+obj/
+
+# Visual Studio
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.user
+*.cache
+*.pdb
+*.idb
+*.opendb
+*.db
+*.ilk
+*.aps
+
+# VS Code workspace junk
+*.code-workspace
+.vscode/
+
+# macOS junk
+.DS_Store
+
+# Linux
+*.o
+*.a
+*.so
+
+# Windows thumbs
+Thumbs.db
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# raylib (FetchContent)
+_deps/
+
+# raylib build intermediates
+**/Debug/
+**/Release/
+**/*.tlog
+**/*.lastbuildstate
+**/*.recipe
+
+# Backup / Temp
+*.tmp
+*.bak
+
+# CLI & GUI build dirs
+cli/build/
+gui-raylib/build/
+
+# IDE junk
+.idea/
